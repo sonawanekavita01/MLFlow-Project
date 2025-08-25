@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/498339756573898396/9610dcec7d0a4f72b59ea30eee5ddd30/artifacts
+end_time: 1756108591559
+entry_point_name: ''
+experiment_id: '498339756573898396'
+lifecycle_stage: active
+run_id: 9610dcec7d0a4f72b59ea30eee5ddd30
+run_name: learned-stag-116
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1756108580043
+status: 3
+tags: []
+user_id: Kavita

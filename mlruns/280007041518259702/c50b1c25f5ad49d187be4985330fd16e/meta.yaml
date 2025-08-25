@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/280007041518259702/c50b1c25f5ad49d187be4985330fd16e/artifacts
+end_time: 1756108725953
+entry_point_name: ''
+experiment_id: '280007041518259702'
+lifecycle_stage: active
+run_id: c50b1c25f5ad49d187be4985330fd16e
+run_name: model_comparison
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1756108725702
+status: 3
+tags: []
+user_id: Kavita

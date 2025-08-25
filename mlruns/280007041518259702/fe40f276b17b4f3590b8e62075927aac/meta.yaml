@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/280007041518259702/fe40f276b17b4f3590b8e62075927aac/artifacts
+end_time: 1756108598257
+entry_point_name: ''
+experiment_id: '280007041518259702'
+lifecycle_stage: active
+run_id: fe40f276b17b4f3590b8e62075927aac
+run_name: Logistic Regression
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1756108593126
+status: 3
+tags: []
+user_id: Kavita

@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/280007041518259702/3c6454e76a6948808ca392bf96485c0e/artifacts
+end_time: 1756108610659
+entry_point_name: ''
+experiment_id: '280007041518259702'
+lifecycle_stage: active
+run_id: 3c6454e76a6948808ca392bf96485c0e
+run_name: Random Forest
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1756108598335
+status: 3
+tags: []
+user_id: Kavita
